@@ -18,7 +18,7 @@ read_request:
 URL_Path:
     .zero 1024
 
-.globl _start
+.global _start
 .section .text
 
 _start:
